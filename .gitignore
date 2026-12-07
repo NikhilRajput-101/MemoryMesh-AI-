@@ -1,0 +1,46 @@
+# Python
+.venv/
+venv/
+__pycache__/
+*.pyc
+*.pyo
+.pytest_cache/
+
+# Environment variables and API keys
+.env
+.env.*
+!.env.example
+!.env.*.example
+
+# Local databases
+*.db
+*.db-*
+*.sqlite
+*.sqlite-*
+*.sqlite3
+*.sqlite3-*
+backups/
+
+# Node.js
+node_modules/
+dist/
+.vite/
+coverage/
+
+# AI model cache
+.cache/
+models_cache/
+*.faiss
+*.safetensors
+*.onnx
+
+# IDE
+.vscode/
+.idea/
+
+# Logs
+*.log
+
+# Operating system
+.DS_Store
+Thumbs.db
